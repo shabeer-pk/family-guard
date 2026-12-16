@@ -1,0 +1,15 @@
+# Firebase config files contain project keys: keep them out of git
+google-services.json
+firebase_options.dart
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.apk
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
